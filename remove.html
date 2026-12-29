@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .demo{
+            color: red;
+            text-align: center;
+            font-weight: bold;
+            font-style: italic;
+            
+        }
+    </style>
+</head>
+<body>
+    <h1 id="text" class="demo">Good morning</h1>
+    <button onclick ="remove()">click</button>
+    <script>
+        function remove(){
+            document.getElementById("text").classList.remove("demo")
+        }
+    </script>
+</body>
+</html>
